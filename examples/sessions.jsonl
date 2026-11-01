@@ -1,0 +1,4 @@
+{"session_id":"run_001","build":"1.0.0","map":"marsh","creature":"reed_runner","duration":30,"outcome":"win","events":[{"id":"r1_damage","at":5,"kind":"damage","amount":300},{"id":"r1_heal","at":10,"kind":"heal","amount":40}]}
+{"session_id":"run_002","build":"1.0.0","map":"marsh","creature":"reed_runner","duration":60,"outcome":"loss","events":[{"id":"r2_damage","at":20,"kind":"damage","amount":120},{"id":"r2_death","at":60,"kind":"death"}]}
+{"session_id":"run_003","build":"1.1.0","map":"marsh","creature":"reed_runner","duration":40,"outcome":"win","events":[{"id":"r3_damage","at":15,"kind":"damage","amount":280}]}
+{"session_id":"run_004","build":"1.1.0","map":"marsh","creature":"reed_runner","duration":20,"outcome":"abandoned","events":[{"id":"r4_damage","at":5,"kind":"damage","amount":40}]}
